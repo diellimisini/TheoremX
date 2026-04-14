@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberSecurity Challenges | THEOREM X</title>
+<link rel="stylesheet" href="theoremx.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">THEOREM X</div>
+  <div class="menu-toggle">&#9776;</div>
+  <ul>
+    <li><a href="theoremx.html">Home</a></li>
+    <li><a href="mission.html">Mission</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="tools.html">Labs</a></li>
+    <li><a class="nav-cta" href="login.html">Login</a></li>
+  </ul>
+</nav>
+
+<section class="hero hero-small">
+  <h1>CyberSecurity Challenges</h1>
+  <p>CTF-style challenges with clearly defined tasks, hints, and a flag-hunting mindset.</p>
+</section>
+
+<section>
+  <h2>Current Challenges</h2>
+  <div class="cards feature-grid">
+    <div class="card feature-card">
+      <h3>Challenge 1: Hidden Flag</h3>
+      <p>Find the hidden flag inside this encoded message: <code>VGhlUXVlc3Rpb25XZWlnaHQ9</code>.</p>
+      <small>Hint: Base64 and pattern recognition.</small>
+    </div>
+    <div class="card feature-card">
+      <h3>Challenge 2: Password Leak</h3>
+      <p>Review the dumped credentials and identify which password is weak and why.</p>
+      <small>Hint: look for repeated characters and missing complexity.</small>
+    </div>
+    <div class="card feature-card">
+      <h3>Challenge 3: Log Analysis</h3>
+      <p>Inspect the simulated login log for a suspicious IP address and unauthorized access attempt.</p>
+      <small>Hint: focus on anomalous timestamps.</small>
+    </div>
+  </div>
+
+  <form id="ctfForm" class="ctf-form">
+    <div class="card">
+      <h3>Enter Answers</h3>
+      <div class="form-group">
+        <label for="answer1">Hidden Flag</label>
+        <input id="answer1" type="text" placeholder="Enter the flag">
+      </div>
+      <div class="form-group">
+        <label for="answer2">Weak Password</label>
+        <input id="answer2" type="text" placeholder="Which password is weak?">
+      </div>
+      <div class="form-group">
+        <label for="answer3">Suspicious IP</label>
+        <input id="answer3" type="text" placeholder="Enter the suspicious IP">
+      </div>
+      <button id="ctfSubmitBtn" type="button" class="btn">Submit Answers</button>
+      <a class="btn" href="tools.html">Back to Labs</a>
+    </div>
+  </form>
+</section>
+
+<footer>
+  &gt; SYSTEM STATUS: SECURE<br>
+  &gt; LAST SCAN: 00:00:01 AGO<br>
+  © 2077 THEOREM X
+</footer>
+
+</body>
+</html>

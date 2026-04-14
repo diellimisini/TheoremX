@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fake Terminal Interface | THEOREM X</title>
+<link rel="stylesheet" href="theoremx.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">THEOREM X</div>
+  <div class="menu-toggle">&#9776;</div>
+  <ul>
+    <li><a href="theoremx.html">Home</a></li>
+    <li><a href="mission.html">Mission</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="tools.html">Labs</a></li>
+    <li><a class="nav-cta" href="login.html">Login</a></li>
+  </ul>
+</nav>
+
+<section class="hero hero-small">
+  <h1>Fake Terminal Interface</h1>
+  <p>A styled terminal simulation for security training and command prompt familiarity.</p>
+</section>
+
+<section>
+  <h2>Terminal</h2>
+  <div class="terminal-window">
+    <div class="terminal-header">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="terminal-body" id="terminalBody">
+      <p><span class="prompt">root@theoremx:~$</span> whoami</p>
+      <p>root</p>
+      <p><span class="prompt">root@theoremx:~$</span> ls /secure</p>
+      <p>flag.txt  config.sys  threat-report.pdf</p>
+      <p><span class="prompt">root@theoremx:~$</span> cat flag.txt</p>
+      <p>FLAG{CYB3R_4N4LYSIS}</p>
+      <p><span class="prompt">root@theoremx:~$</span> exit</p>
+      <p>logout</p>
+    </div>
+    <div class="terminal-footer">
+      <span class="prompt">root@theoremx:~$</span>
+      <input id="terminalInput" class="terminal-input" type="text" placeholder="Type command here..." autocomplete="off">
+    </div>
+  </div>
+  
+
+  <div class="cards">
+    <div class="card">
+      <h3>Terminal Notes</h3>
+      <p>The fake terminal shows a command flow, system inspection, and file discovery like a security analyst would use.</p>
+      <a class="btn" href="tools.html">Back to Labs</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &gt; SYSTEM STATUS: SECURE<br>
+  &gt; LAST SCAN: 00:00:01 AGO<br>
+  © 2077 THEOREM X
+</footer>
+
+</body>
+</html>

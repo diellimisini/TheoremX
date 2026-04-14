@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phishing Quiz | THEOREM X</title>
+<link rel="stylesheet" href="theoremx.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">THEOREM X</div>
+  <div class="menu-toggle">&#9776;</div>
+  <ul>
+    <li><a href="theoremx.html">Home</a></li>
+    <li><a href="mission.html">Mission</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="tools.html">Labs</a></li>
+    <li><a class="nav-cta" href="login.html">Login</a></li>
+  </ul>
+</nav>
+
+<section class="hero hero-small">
+  <h1>Phishing Quiz</h1>
+  <p>Review example messages and choose the safest response for each suspicious scenario.</p>
+</section>
+
+<section>
+  <h2>Quiz Questions</h2>
+  <form id="phishingQuizForm" class="quiz-form">
+    <div class="quiz-question">
+      <h3>1. Email from IT</h3>
+      <p>The message asks you to reset your password using a link labeled "secure reset." What should you do?</p>
+      <label><input type="radio" name="question1" value="open"> Open the link and follow instructions.</label>
+      <label><input type="radio" name="question1" value="verify"> Verify the sender and access your account directly.</label>
+      <label><input type="radio" name="question1" value="reply"> Reply with your current password.</label>
+    </div>
+    <div class="quiz-question">
+      <h3>2. Unexpected Attachment</h3>
+      <p>You receive an attachment from an unknown sender with urgent language. What is safest?</p>
+      <label><input type="radio" name="question2" value="download"> Download and open it immediately.</label>
+      <label><input type="radio" name="question2" value="delete"> Delete the message and report it.</label>
+      <label><input type="radio" name="question2" value="forward"> Forward it to a colleague.</label>
+    </div>
+    <div class="quiz-question">
+      <h3>3. Financial Request</h3>
+      <p>A message asks you to wire money to a vendor you never heard of. What do you do?</p>
+      <label><input type="radio" name="question3" value="send"> Send the funds without checking.</label>
+      <label><input type="radio" name="question3" value="confirm"> Confirm the request with your manager using trusted channels.</label>
+      <label><input type="radio" name="question3" value="ignore"> Ignore it and leave it in your inbox.</label>
+    </div>
+    <button id="quizSubmitBtn" type="button" class="btn">Submit Quiz</button>
+    
+  </form>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Quiz Tip</h3>
+      <p>Look for unfamiliar senders, urgent requests, and links that do not match the official domain.</p>
+      <a class="btn" href="tools.html">Back to Labs</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &gt; SYSTEM STATUS: SECURE<br>
+  &gt; LAST SCAN: 00:00:01 AGO<br>
+  © 2077 THEOREM X
+</footer>
+
+</body>
+</html>
