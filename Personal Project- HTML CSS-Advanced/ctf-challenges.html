@@ -35,13 +35,13 @@
     </div>
     <div class="card feature-card">
       <h3>Challenge 2: Password Leak</h3>
-      <p>Review the dumped credentials and identify which password is weak and why.</p>
+      <p>Review the dumped credentials and identify which password is weak and why: <br><br> Pass1: <code>weakpassword123</code>, <br> Pass2: <code>StrongP@ssw0rd!</code></p>
       <small>Hint: look for repeated characters and missing complexity.</small>
     </div>
     <div class="card feature-card">
-      <h3>Challenge 3: Log Analysis</h3>
-      <p>Inspect the simulated login log for a suspicious IP address and unauthorized access attempt.</p>
-      <small>Hint: focus on anomalous timestamps.</small>
+      <h3>Challenge 3: Web Exploitation</h3>
+      <p>Explore the <a href="vulnerable-site.html" target="_blank">vulnerable website</a> and find the flag by exploiting a security vulnerability.</p>
+      <small>Hint: Try common web vulnerabilities like SQL injection or XSS.</small>
     </div>
   </div>
 
@@ -57,8 +57,8 @@
         <input id="answer2" type="text" placeholder="Which password is weak?">
       </div>
       <div class="form-group">
-        <label for="answer3">Suspicious IP</label>
-        <input id="answer3" type="text" placeholder="Enter the suspicious IP">
+        <label for="answer3">Flag from Web Exploitation</label>
+        <input id="answer3" type="text" placeholder="Enter the flag from the vulnerable site">
       </div>
       <button id="ctfSubmitBtn" type="button" class="btn">Submit Answers</button>
       <a class="btn" href="tools.html">Back to Labs</a>
@@ -72,5 +72,6 @@
   © 2077 THEOREM X
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
