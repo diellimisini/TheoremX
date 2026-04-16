@@ -93,7 +93,7 @@ if (ctfSubmitBtn) {
         alert(`You got ${correct}/3 correct!`);
     });
 }
-// Mobile menu toggle
+// Hamburger menu thingy
 let menuToggle = document.querySelector('.menu-toggle');
 let navUl = document.querySelector('nav ul');
 
