@@ -107,13 +107,20 @@ if (menuToggle && navUl) {
 
 let mainTerminal = document.getElementById("terminalBody");
 let terminalInput = document.getElementById("terminalInput");
+let ipLinkInput = document.getElementById("ipLinkInput");
 let enterBtn = document.getElementById("enter");
 
 enterBtn.addEventListener("click", () => {
     const command = terminalInput.value.trim();
     if (command === "help"){
         mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;
-        mainTerminal.innerHTML += `<div class="terminal-output">Available commands: help, about, netprobe, netstat, sshx, sudoify, tracenet.</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output">Available commands: help, about,infotools , netprobe, netstat, sshx, sudoify, tracenet.</div>`;
+    }else if (command === "about"){
+        mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;    
+        mainTerminal.innerHTML += `<div class="terminal-output">This website was built by TheoremX team.</div>`;
+    }else if (command === "infotools"){
+        mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output">netprobe(IP/URL deep scan: ports/services/vulns), netstat(local network connections & ports), sshx(user@IP/URL secure remote login), sudoify(local privilege escalation to root), tracenet(IP/URL hop-by-hop route & latency)</div>`;
     }
 });
 
