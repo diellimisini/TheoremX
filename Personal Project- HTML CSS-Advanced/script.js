@@ -102,3 +102,18 @@ if (menuToggle && navUl) {
         navUl.classList.toggle('active');
     });
 }
+
+//Terminali
+
+let mainTerminal = document.getElementById("terminalBody");
+let terminalInput = document.getElementById("terminalInput");
+let enterBtn = document.getElementById("enter");
+
+enterBtn.addEventListener("click", () => {
+    const command = terminalInput.value.trim();
+    if (command === "help"){
+        mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output">Available commands: help, about, netprobe, netstat, sshx, sudoify, tracenet.</div>`;
+    }
+});
+

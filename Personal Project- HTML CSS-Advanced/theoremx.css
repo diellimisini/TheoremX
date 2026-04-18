@@ -544,6 +544,23 @@ section:last-of-type {
   cursor:pointer;
 }
 
+#enter {
+        background-color: black;
+        color: cyan;
+        border: 2px solid cyan;
+        padding: 12px 30px;
+        font-size: 18px;
+        cursor: pointer;
+        border-radius: 8px;
+        transition: 0.3s ease;
+    }
+
+    #enter:hover {
+        background-color: cyan;
+        color: black;
+        box-shadow: 0 0 15px cyan;
+    }
+
 
 @media (max-width:420px){
   .login-card{width:100%;padding:1.25rem;border-radius:8px}
