@@ -112,15 +112,74 @@ let enterBtn = document.getElementById("enter");
 
 enterBtn.addEventListener("click", () => {
     const command = terminalInput.value.trim();
+    const ipLink = ipLinkInput.value.trim();
     if (command === "help"){
         mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;
-        mainTerminal.innerHTML += `<div class="terminal-output">Available commands: help, about,infotools , netprobe, netstat, sshx, sudoify, tracenet.</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output">Available commands: help, about, infotools, netprobe, netstat, sshx, sudoify, tracenet.</div>`;
     }else if (command === "about"){
         mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;    
         mainTerminal.innerHTML += `<div class="terminal-output">This website was built by TheoremX team.</div>`;
     }else if (command === "infotools"){
         mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;
         mainTerminal.innerHTML += `<div class="terminal-output">netprobe(IP/URL deep scan: ports/services/vulns), netstat(local network connections & ports), sshx(user@IP/URL secure remote login), sudoify(local privilege escalation to root), tracenet(IP/URL hop-by-hop route & latency)</div>`;
+    }else if (command === "netprobe"){
+        mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + ` ` + ipLink + `</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output"><pre>[NETPROBE] Initializing deep scan...
+        Target: ${ipLink}
+        Latency: 12ms
+
+        PORT   STATE   SERVICE     VERSION
+        22     OPEN    SSH         OpenSSH 8.2
+        80     OPEN    HTTP        Apache 2.4.41
+        443    OPEN    HTTPS       Nginx 1.18
+
+        [!] Potential Weakness Detected:
+        - Outdated SSH version
+        - HTTP directory listing enabled
+
+        Scan complete.</pre></div>`;
+    }else if (command === "netstat"){
+        mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output"><pre>Active Connections
+        ---------------------------
+        PROTO   LOCAL              REMOTE             STATE
+        TCP     192.168.1.5:50432  142.250.74.14:443  ESTABLISHED
+        TCP     192.168.1.5:22     192.168.1.10:60321 ESTABLISHED
+        TCP     0.0.0.0:80         LISTENING
+
+        Connections: 3 active</pre></div>`;
+    }else if (command === "sshx"){
+        mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + ` ` + ipLink + `</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output"><pre>[SSHX] Establishing secure connection...
+        Encrypting tunnel... OK
+        Spoofing fingerprint... OK
+
+        Connected to ${ipLink} as user 'admin'.
+
+        Welcome back, admin.
+        Last login: 18 Apr 2026
+
+        admin@remote:~$</pre></div>`;
+    }else if (command === "sudoify"){
+        mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + `</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output"><pre>[AUTH] Requesting elevated privileges...
+        Password: ********
+
+        Access Granted.
+        You are now operating as ROOT.
+
+        WARNING: System integrity overrides enabled.</pre></div>`;
+    }else if (command === "tracenet"){
+        mainTerminal.innerHTML += `<div class="terminal-output"><span class="prompt">root@theoremx:~$</span> ` + command + ` ` + ipLink + `</div>`;
+        mainTerminal.innerHTML += `<div class="terminal-output"><pre>Tracing route to ${ipLink}...
+
+        1   192.168.1.1      1ms
+        2   10.0.0.1         5ms
+        3   172.16.0.1       12ms
+        4   142.250.74.14    24ms
+
+        Trace complete.
+        Hops: 4</pre></div>`;
     }
 });
 
