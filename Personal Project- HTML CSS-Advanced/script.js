@@ -103,7 +103,7 @@ if (menuToggle && navUl) {
     });
 }
 
-//Terminali
+//Terminali(Has fake commands)
 
 let mainTerminal = document.getElementById("terminalBody");
 let terminalInput = document.getElementById("terminalInput");
