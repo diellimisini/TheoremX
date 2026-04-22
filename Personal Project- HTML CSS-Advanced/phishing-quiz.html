@@ -27,31 +27,56 @@
 
 <section>
   <h2>Quiz Questions</h2>
-  <form id="phishingQuizForm" class="quiz-form">
-    <div class="quiz-question">
-      <h3>1. Email from IT</h3>
-      <p>The message asks you to reset your password using a link labeled "secure reset." What should you do?</p>
-      <label><input type="radio" name="question1" value="open"> Open the link and follow instructions.</label>
-      <label><input type="radio" name="question1" value="verify"> Verify the sender and access your account directly.</label>
-      <label><input type="radio" name="question1" value="reply"> Reply with your current password.</label>
-    </div>
-    <div class="quiz-question">
-      <h3>2. Unexpected Attachment</h3>
-      <p>You receive an attachment from an unknown sender with urgent language. What is safest?</p>
-      <label><input type="radio" name="question2" value="download"> Download and open it immediately.</label>
-      <label><input type="radio" name="question2" value="delete"> Delete the message and report it.</label>
-      <label><input type="radio" name="question2" value="forward"> Forward it to a colleague.</label>
-    </div>
-    <div class="quiz-question">
-      <h3>3. Financial Request</h3>
-      <p>A message asks you to wire money to a vendor you never heard of. What do you do?</p>
-      <label><input type="radio" name="question3" value="send"> Send the funds without checking.</label>
-      <label><input type="radio" name="question3" value="confirm"> Confirm the request with your manager using trusted channels.</label>
-      <label><input type="radio" name="question3" value="ignore"> Ignore it and leave it in your inbox.</label>
-    </div>
-    <button id="quizSubmitBtn" type="button" class="btn">Submit Quiz</button>
-    
-  </form>
+<form id="phishingQuizForm" class="quiz-form">
+  <div class="quiz-question">
+    <h3>1. Email from IT</h3>
+    <p>The message asks you to reset your password using a link labeled "secure reset." What should you do?</p>
+    <label><input type="radio" name="question1" value="open"> Open the link and follow instructions.</label>
+    <label><input type="radio" name="question1" value="reply"> Reply with your current password.</label>
+    <label><input type="radio" id="correct1" name="question1" value="verify"> Verify the sender and access your account directly.</label>
+  </div>
+
+  <div class="quiz-question">
+    <h3>2. Unexpected Attachment</h3>
+    <p>You receive an attachment from an unknown sender with urgent language. What is safest?</p>
+    <label><input type="radio" name="question2" value="download"> Download and open it immediately.</label>
+    <label><input type="radio" id="correct2" name="question2" value="delete"> Delete the message and report it.</label>
+    <label><input type="radio" name="question2" value="forward"> Forward it to a colleague.</label>
+  </div>
+
+  <div class="quiz-question">
+    <h3>3. Financial Request</h3>
+    <p>A message asks you to wire money to a vendor you never heard of. What do you do?</p>
+    <label><input type="radio" id="correct3" name="question3" value="confirm"> Confirm the request with your manager using trusted channels.</label>
+    <label><input type="radio" name="question3" value="send"> Send the funds without checking.</label>
+    <label><input type="radio" name="question3" value="ignore"> Ignore it and leave it in your inbox.</label>
+  </div>
+
+  <div class="quiz-question">
+    <h3>4. Fake Website Login</h3>
+    <p>You click a link from an email and it opens a login page that looks like your bank website. What should you do?</p>
+    <label><input type="radio" name="question4" value="login"> Enter your username and password.</label>
+    <label><input type="radio" id="correct4" name="question4" value="check"> Check the website URL carefully before doing anything.</label>
+    <label><input type="radio" name="question4" value="ignore"> Save the page for later.</label>
+  </div>
+
+  <div class="quiz-question">
+    <h3>5. SMS Message Scam</h3>
+    <p>You receive a text saying your package is delayed and asks you to click a link. What is the safest response?</p>
+    <label><input type="radio" name="question5" value="click"> Click the link immediately.</label>
+    <label><input type="radio" name="question5" value="reply"> Reply with personal information.</label>
+    <label><input type="radio" id="correct5" name="question5" value="official"> Check the delivery status through the official website or app.</label>
+  </div>
+
+  <h2 id="quizResult" style="margin-top:20px; text-align:center; color:#00ff88; font-family:Arial, sans-serif; font-size:28px;">
+    Your score will appear here
+  </h2>
+
+  <br>
+  <button id="quizSubmitBtn" type="button" class="btn">Submit Quiz</button>
+  <br>
+  <br>
+</form>
 
   <div class="cards">
     <div class="card">
@@ -69,5 +94,31 @@
 </footer>
 
 <script src="script.js"></script>
+
+<script>
+document.getElementById("quizSubmitBtn").addEventListener("click", function () {
+    let score = 0;
+
+    if (document.getElementById("correct1").checked) score++;
+    if (document.getElementById("correct2").checked) score++;
+    if (document.getElementById("correct3").checked) score++;
+    if (document.getElementById("correct4").checked) score++;
+    if (document.getElementById("correct5").checked) score++;
+
+    let result = document.getElementById("quizResult");
+    result.innerHTML = "Your score is: " + score + "/5";
+
+    if (score === 5) {
+        result.style.color = "#00ff88";
+        result.innerHTML += " - Excellent! You have a strong understanding of phishing threats.";
+    } else if (score >= 3) {
+        result.style.color = "#ffff00";
+        result.innerHTML += " - Good job! Review the tips to improve your awareness.";
+    } else {
+        result.style.color = "#ff0000";
+        result.innerHTML += " - Be cautious! Consider reviewing the quiz tips and resources.";
+    }
+});
+</script>
 </body>
 </html>
